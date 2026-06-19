@@ -1,0 +1,16 @@
+QUESTION
+
+Take a real-world operational system that can be observed (bank, supermarket) and identify the elements associated with it in terms of variability, complexity, and interconnectedness.
+
+ANSWER
+
+A supermarket checkout system is a real-world operational system.
+
+Variability:
+Customers arrive at different times and require different service times.
+
+Complexity:
+The system includes customers, cashiers, checkout counters, payment systems, and queues.
+
+Interconnectedness:
+Customer arrivals affect queue lengths, and cashier speed affects waiting times. A change in one part of the system can affect the whole system.

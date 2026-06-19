@@ -1,0 +1,9 @@
+QUESTION
+
+Think of everyday situations that simulation could analyze. What aspects of the situation make the simulation approach specifically appropriate for analyzing the situation? What aspects of sustainability can you incorporate into the simulation?
+
+ANSWER
+
+One everyday situation that simulation could analyze is a university cafeteria queue.
+Simulation is appropriate because customer arrivals and waiting times change throughout the day. Testing different solutions in the real cafeteria could disrupt normal operations, while simulation allows safe and fast experimentation.
+Sustainability can be included by analyzing energy consumption, food waste, staff workload, and customer waiting times. This can help improve efficiency and reduce resource usage.
